@@ -1,18 +1,14 @@
 {
   "functions": {
-    "api/download.py": {
+    "api/index.py": {
       "runtime": "python3.9",
       "maxDuration": 30
     }
   },
   "routes": [
     {
-      "src": "/api/(.*)",
-      "dest": "/api/download.py"
-    },
-    {
       "src": "/(.*)",
-      "dest": "/api/download.py"
+      "dest": "/api/index.py"
     }
   ]
 }
